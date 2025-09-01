@@ -1,0 +1,53 @@
+Hackathon Activity 7: Code signing with private key
+
+#
+
+© 2025–2027
+Cognizant | Private
+
+01
+Obtain a self signed certificate for internal use
+
+Prepare the software or script that needs to be signed(e.g executable,
+installer or script fil.
+
+Use a code signing tool like signtool to apply digital signature
+
+Timestamp the signature
+
+Verify the signature
+
+Solution Approach
+
+02
+
+Key Criteria
+
+While installing the code, no unknown
+publisher or untrusted message appears to
+users.
+
+Any unauthorized changes to the signed code
+cause signature verification to fail.
+
+03
+
+Technology Stacks
+
+Operating System : Windows 11
+
+Certificate generating tool :Openssl
+
+Signing tool : signtool.exe
+
+
+
+04
+
+Outcomes
+
+By implementing code signing with a private key, a student learns
+how to ensure software authenticity and integrity using
+cryptographic principles. They also gain hands-on experience with
+digital signatures, public key infrastructure, and secure software
+distribution practices.
